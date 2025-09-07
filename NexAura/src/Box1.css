@@ -1,0 +1,123 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.box1{
+ padding-left: 20px;
+ position: relative;
+ top: 105px;
+ height: 700px; 
+}
+.box1::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 8px; 
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.05), transparent);
+  border-radius: 50% / 100% 100% 0 0;
+}
+.box1{
+  border-bottom: 1px solid #ccc;
+  box-shadow: 0px 8px 8px -2px rgba(0, 0, 0, 0.3);
+}
+.box1 p{
+  font-size: 60px;   
+  position: relative;
+  top: 20px;
+  margin-left: 15px;
+}
+.box1 h2{
+  font-family:'Courier New', Courier, monospace;
+  margin-top: 30px;
+  position: absolute;
+  left: 40px;
+}
+.box1 button{
+  margin-top: 140px;
+  margin-left: 25px;
+  padding: 18px 45px;
+  border-radius: 15px;
+  background-color: #00BFFF;
+  color: white;
+  border: none;
+  float: left;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 19px;
+}
+
+.box1 #img1{
+  position:absolute;
+  bottom: 150px;
+  left: 720px;
+  float: left;
+}
+.box1 #img2{
+  position: absolute;
+  top: 540px;
+  left: 30px;
+  float: left;
+}
+.box1 #img3{
+  position: absolute;
+  top: 545px;
+  left: 150px;
+  float: left;
+}
+.box1 #img4{
+  position: absolute;
+  top: 535px;
+  left: 215px;
+  float: left;
+}
+.box1 #img5{
+  position: absolute;
+  top: 540px;
+  left: 295px;
+  float: left;
+}
+.box1 #img6{
+  position: absolute;
+  top: 545px;
+  left: 395px;
+  float: left;
+}   
+.box1 #img7{
+  position: absolute;
+  top: 525px;
+  left: 470px;
+  float: left;
+}   
+.box1 #img8{
+  position: absolute;
+  top: 540px;
+  left: 585px;
+  float: left;
+}
+.box1 #img9{
+  position: absolute;
+  top: 540px;
+  left: 670px;
+  float: left;
+}
+ .shapee1{
+  width: 125px;
+  height: 650px;
+  background-color: #3b5df5;
+  border-radius: 40px;
+  position:absolute;
+  left: 895px;
+  bottom: 90px;
+  transform: rotate(-45deg);
+ }
+  .shapee2{
+  width: 125px;
+  height: 500px;
+  background-color: #00BFFF;
+  border-radius: 40px;
+  position:absolute;
+  left: 806px;
+  bottom: 65px;
+  transform: rotate(-45deg);
+ }

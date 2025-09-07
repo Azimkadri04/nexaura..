@@ -1,0 +1,10 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#meeting{
+  float: left;
+  position: relative;
+  right: 600px;
+  bottom: 46px;
+}

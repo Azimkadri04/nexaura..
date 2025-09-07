@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.content3{
+    width:595px;
+    height: 500px;
+    background-color: green;
+    float: left;
+    position: relative;
+    left: 605px;
+    bottom: 546px;
+    color: white;
+}
+.content3{
+    text-align: center
+}
+.content3 h1{
+    margin-top: 150px;
+}
+.content3 p{
+    margin-top: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
